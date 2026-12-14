@@ -80,4 +80,4 @@ npm run art:manifest
 npm run art:manifest:check
 ```
 
-[事实变更日志](docs/CHANGELOG.md) · [设计基线](docs/design.md) · [Q6 决策与扩展边界](docs/analysis/q6-decisions-and-boundary.md) · [历史改造志（保留原文）](docs/v2-overhaul-notes.md) · [美术溯源清单](docs/art-manifest.md) · [随包美术素材](web/public/art/v4) · [E2E 测试说明](TEST_INFRA.md)
+[玩法概要总纲](docs/gameplay-overview.md) · [事实变更日志](docs/CHANGELOG.md) · [设计基线](docs/design.md) · [Q6 决策与扩展边界](docs/analysis/q6-decisions-and-boundary.md) · [历史改造志（保留原文）](docs/v2-overhaul-notes.md) · [美术溯源清单](docs/art-manifest.md) · [随包美术素材](web/public/art/v4) · [E2E 测试说明](TEST_INFRA.md)
